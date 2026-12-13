@@ -18,7 +18,7 @@ Services may include:
 
 ## Website
 
-https://tarotbylea.com
+https://uptarot.com
 
 ## Why Clients Choose Tarot By Lea
 
